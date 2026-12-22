@@ -9,7 +9,7 @@
 | 올린 날 | 결정 | 몫 | 자세히 |
 |---|---|---|---|
 | 12-22 | OCO 부분 체결 버그를 고칠지 | 대표 | 재윤 회고 `C:\dev\Invest\plans\review-2026-12-22\tradingbot.html` · 엔진 타워 |
-| 12-22 | 의도서 "지금 목표"를 12-14 결정에 맞게 고쳐 쓰기 | 지안 | `C:\dev\_control-tower\intent\TradingBot.md` |
+해결: 의도서 "지금 목표"를 12-14 결정에 맞게 고침 — 지안 12-22(_control-tower 7f225ce).
 다음: 이 폴더에서 할 일 없음 — 엔진 bat 이 매일 밀어 넣는다. 문제는 도윤(엔진 타워)에게.
 더 볼 곳: `OUTPUTS.md` · 엔진 HANDOFF · 의도서 · 로컬 `WORKLOG.md`(gitignored)
 
